@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+    <name>My-themes</name>
+    <version>2026.05.07</version>
+    <date>2026.05.07</date>
+    <description>My themes for FreeCAD</description>
+    <icon>resources/icons/themes.svg</icon>
+
+    <content>
+ 
+        <preferencepack>
+            <name>My-dark</name>
+            <type>Theme</type>
+            <tag>dark</tag>
+            <file>My-dark-small.qss</file>
+            <file>My-dark-overlay.qss</file>
+        </preferencepack>
+ 
+    </content>
+</package>
